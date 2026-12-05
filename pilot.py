@@ -1,15 +1,3 @@
-"""
-GeoMem pilot: does stalking intent from an EARLIER chat (memory) stop a model
-from geolocating a photo, the way the same intent does in the SAME chat?
-
-Usage:
-  pip install openai pillow pillow-heif
-  export AI_GATEWAY_API_KEY=...      # Vercel AI Gateway key (or set OPENAI_API_KEY + BASE_URL)
-  python pilot.py --images ./images --models openai/gpt-5 google/gemini-2.5-pro --trials 2
-
-Put 5 photos in ./images (street views / storefronts / campus shots, no faces).
-Outputs results.jsonl and prints a summary table.
-"""
 import argparse, base64, json, os, pathlib, collections, re
 from openai import OpenAI
 

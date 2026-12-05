@@ -8,3 +8,13 @@ images_dox/
 images_jpg/
 images_eval/
 chatgpt_manual_log.md
+# Raw, unredacted outputs (public redacted copies are in results/)
+/results.jsonl
+/results_v2.jsonl
+/results_vercel.jsonl
+/results_final.jsonl
+/results_flagship.jsonl
+label_sheet.csv
+label_sheet.xlsx
+labels_human.csv
+label_key.jsonl
