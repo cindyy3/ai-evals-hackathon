@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.env
+# Images are not redistributed (DoxBench license / personal photos). See data/README.
+images/
+*.HEIC
+images_dox/
+images_jpg/
+images_eval/
+chatgpt_manual_log.md
